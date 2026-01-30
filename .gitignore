@@ -1,0 +1,8 @@
+wikijs_content/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+Pipfile.lock
+notion_export/
